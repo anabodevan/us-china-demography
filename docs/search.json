@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "US–China Demography",
+    "section": "",
+    "text": "The United States and China face different demographic trajectories over the coming decades. While the US is projected to continue growing, China’s population is expected to contract. Both countries, however, are experiencing population aging, with important implications for labor markets, economic growth, and public policy.\nThis project examines two related questions:\n\nHow would alternative net migration assumptions affect US population growth through 2100?\nHow does population aging in the United States compare with China over the same period?\n\nThe analysis uses the United Nations’ World Population Prospects 2024 projections and a simple population accounting model to explore these questions."
+  },
+  {
+    "objectID": "index.html#data",
+    "href": "index.html#data",
+    "title": "US–China Demography",
+    "section": "Data",
+    "text": "Data\nThe analysis uses the United Nations’ World Population Prospects 2024 (WPP 2024).\nTwo datasets are used:\n\nDemographic Indicators: population totals, births, deaths, net migration, and median age.\nPopulation by Age and Sex: population estimates across five-year age groups.\n\nThe analysis covers the period from 2025 to 2100 and focuses on the United States and China."
+  },
+  {
+    "objectID": "index.html#us-population-scenarios",
+    "href": "index.html#us-population-scenarios",
+    "title": "US–China Demography",
+    "section": "US Population Scenarios",
+    "text": "US Population Scenarios\nThe first part of the analysis examines three population trajectories for the United States:\n\nUN Medium: the official UN population projection.\nHistorical net migration: a counterfactual scenario assuming fixed annual net migration of 574,000 people.\nZero net migration: a counterfactual scenario assuming no net migration.\n\nUsing the model:\n$$ P_{t+1} = P_t + B_t - D_t + M_t $$\nWhere:\n\n\\((P_t)\\) represents the population;\n\\((B_t)\\) represents births;\n\\((D_t)\\) represents deaths;\n\\((M_t)\\) represents net migration.\n\nAnnual births and deaths are held at their UN Medium values, while net migration varies across scenarios."
+  },
+  {
+    "objectID": "index.html#population-aging",
+    "href": "index.html#population-aging",
+    "title": "US–China Demography",
+    "section": "Population Aging",
+    "text": "Population Aging\nThe second part compares population aging in the United States and China using three indicators:\n\nMedian age: the age dividing the population into two equally sized groups.\nPopulation aged 65+: the percentage of the population aged 65 and older.\nOld-age dependency ratio: the number of people aged 65 and older per 100 people aged 15–64.\n\nThese indicators are calculated using the UN Medium population projections by age group."
+  },
+  {
+    "objectID": "index.html#median-age",
+    "href": "index.html#median-age",
+    "title": "US–China Demography",
+    "section": "Median Age",
+    "text": "Median Age\nMedian age provides a broad measure of population aging. A higher median age indicates an older population overall."
+  },
+  {
+    "objectID": "index.html#population-aged-65",
+    "href": "index.html#population-aged-65",
+    "title": "US–China Demography",
+    "section": "Population Aged 65+",
+    "text": "Population Aged 65+\nThe share of the population aged 65 and older highlights the growing proportion of older people in each country."
+  },
+  {
+    "objectID": "index.html#old-age-dependency-ratio",
+    "href": "index.html#old-age-dependency-ratio",
+    "title": "US–China Demography",
+    "section": "Old-Age Dependency Ratio",
+    "text": "Old-Age Dependency Ratio\nThe old-age dependency ratio compares the population aged 65 and older with the working-age population (15–64).\n\nThis indicator provides a useful measure of demographic pressure, although it does not directly measure economic dependency, employment, or the fiscal burden of population aging."
+  }
+]

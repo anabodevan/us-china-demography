@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  favicon: static/profile/jellyfish.png
+  navbar:
+    logo: static/profile/jellyfish-2.jpeg
+    search: false
+    tools:
+      - icon: github
+        href: https://github.com/anabodevan
+      - icon: linkedin
+        href: https://linkedin.com/in/analuisabodevan
+  page-footer:
+    left: >-
+     &#169; 2026 Ana Bodevan &#8729; Made with [Quarto](https://quarto.org)
+    right:
+      - text: favicon by Flaticon
+        href: https://www.flaticon.com/free-icons/jellyfish
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    highlight: atom-one
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    code-fold: true
+    code-tools: true
+    html-math-method: mathjax

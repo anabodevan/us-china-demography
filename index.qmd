@@ -1,0 +1,138 @@
+---
+title: "US–China Demography"
+subtitle: "Population Dynamics and Demographic Aging, 2025–2100"
+author: "Ana Bodevan"
+date: "12/16/2026"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+# Introduction
+
+The United States and China face different demographic trajectories over the coming decades. While the US is projected to continue growing, China's population is expected to contract. Both countries, however, are experiencing population aging, with important implications for labor markets, economic growth, and public policy.
+
+This project examines two related questions:
+
+1.  How would alternative net migration assumptions affect US population growth through 2100?
+2.  How does population aging in the United States compare with China over the same period?
+
+The analysis uses the United Nations' *World Population Prospects 2024* projections and a simple population accounting model to explore these questions.
+
+# Data and Methodology
+
+## Data
+
+The analysis uses the United Nations' *World Population Prospects 2024* (WPP 2024).
+
+Two datasets are used:
+
+- **Demographic Indicators:** population totals, births, deaths, net migration, and median age.
+- **Population by Age and Sex:** population estimates across five-year age groups.
+
+The analysis covers the period from 2025 to 2100 and focuses on the United States and China.
+
+## US Population Scenarios
+
+The first part of the analysis examines three population trajectories for the United States:
+
+1.  **UN Medium:** the official UN population projection.
+2.  **Historical net migration:** a counterfactual scenario assuming fixed annual net migration of 574,000 people.
+3.  **Zero net migration:** a counterfactual scenario assuming no net migration.
+
+Using the model:
+
+$P_{t+1}$ = $P_t$ + $B_t$ - $D_t$ + $M_t$
+
+Where:
+
+- $(P_t)$ represents the population;
+- $(B_t)$ represents births;
+- $(D_t)$ represents deaths;
+- $(M_t)$ represents net migration.
+
+Annual births and deaths are held at their UN Medium values, while net migration varies across scenarios.
+
+## Population Aging
+
+The second part compares population aging in the United States and China using three indicators:
+
+- **Median age:** the age dividing the population into two equally sized groups.
+- **Population aged 65+:** the percentage of the population aged 65 and older.
+- **Old-age dependency ratio:** the number of people aged 65 and older per 100 people aged 15–64.
+
+These indicators are calculated using the UN Medium population projections by age group.
+
+# US Population Scenarios
+
+The UN Medium projection indicates continued population growth in the United States through 2100. However, alternative migration assumptions produce substantially different outcomes.
+
+![](figures/us_population_scenarios.png){fig-alt="US population projections under three alternative migration scenarios from 2025 to 2100" width="100%"}
+
+By 2100, the three scenarios produce the following approximate population totals:
+
+| Scenario                             | Population in 2100 |
+|:-------------------------------------|-------------------:|
+| UN Medium                            |      421.3 million |
+| Historical net migration (574k/year) |      367.9 million |
+| Zero net migration                   |      324.8 million |
+
+The results illustrate the importance of migration to long-term population growth. Under the historical net migration counterfactual, the US population would be approximately 53 million smaller than the UN Medium projection by 2100. Under zero net migration, the difference would reach approximately 96 million.
+
+These estimates should be interpreted with caution. Since births and deaths remain fixed at UN Medium values, the model does not account for how changes in population size and age structure might affect future demographic flows.
+
+# Population Aging: United States vs. China
+
+Population growth alone does not capture the full demographic picture. Changes in age structure are equally important, particularly as both countries experience increasing longevity and lower fertility.
+
+## Median Age
+
+Median age provides a broad measure of population aging. A higher median age indicates an older population overall.
+
+![](figures/median_age_comparison.png){fig-alt="Median age projections for the United States and China from 2025 to 2100" width="100%"}
+
+## Population Aged 65+
+
+The share of the population aged 65 and older highlights the growing proportion of older people in each country.
+
+![](figures/population_65_plus.png){fig-alt="Projected share of population aged 65 and older in the United States and China" width="100%"}
+
+## Old-Age Dependency Ratio
+
+The old-age dependency ratio compares the population aged 65 and older with the working-age population (15–64).
+
+![](figures/old_age_dependency.png){fig-alt="Projected old-age dependency ratio in the United States and China through 2100" width="100%"}
+
+This indicator provides a useful measure of demographic pressure, although it does not directly measure economic dependency, employment, or the fiscal burden of population aging.
+
+# Discussion and Limitations
+
+There are several limitations to this analysis:
+
+- The migration scenarios are illustrative counterfactuals, not independent forecasts.
+- Births and deaths are held fixed at UN Medium values in the migration model.
+- The model does not account for age-specific fertility, mortality, or migration.
+- The aging comparison uses the UN Medium projections and does not incorporate alternative demographic scenarios.
+- The old-age dependency ratio is a demographic measure and does not reflect actual labor-force participation or economic dependency.
+
+# Conclusion
+
+The demographic futures of the United States and China will be shaped not only by population growth, but also by migration and changing age structures.
+
+For the United States, the counterfactual scenarios illustrate how different net migration assumptions can lead to substantially different population sizes by 2100. Meanwhile, the comparison with China highlights the importance of examining population aging alongside aggregate population growth.
+
+Together, these analyses demonstrate why migration and age structure are central to understanding long-term demographic change.
+
+# Reproducibility
+
+The project was developed using R and Quarto and is available on its repository.
+
+- `R/01-import-data.R`: imports the UN datasets.
+- `R/02-clean-data.R`: filters and prepares the data.
+- `R/03-demographic-model.R`: calculates the US migration scenarios.
+- `R/04-visualizations.R`: creates the US population scenario chart and calculates and visualizes the US-China aging indicators
+
+**Data source:** United Nations, Department of Economic and Social Affairs, Population Division. *World Population Prospects 2024.*
+
+[UN World Population Prospects](https://population.un.org/wpp/)

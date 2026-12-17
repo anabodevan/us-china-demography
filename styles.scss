@@ -1,0 +1,91 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+// Deep blue palette
+$blue-deep: #0f294a; // Primary deep oceanic blue
+$blue-abyss: #08182e; // Darker midnight blue for navbar & hover states
+$blue-soft: #eef4fa; // Subtle icy-blue tint for inline code & callouts
+$blue-border: #b8cde3; // Muted slate-blue for borders and dividers
+$blue-highlight: #7dd3fc; // Crisp sky-blue accent for dark navbar active links
+
+// Layout & margins
+$grid-body-width: 950px; // Widens the central text column (default: 800px)
+$grid-margin-width: 200px; // Narrows the right-hand margin/TOC column (default: 250px)
+
+// Font families
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$headings-font-family: "Plus Jakarta Sans", sans-serif;
+$font-family-monospace: "JetBrains Mono", monospace;
+
+// Typography sizing & spacing
+$font-size-root: 16px;
+$line-height-base: 1.65;
+$headings-font-weight: 700;
+$headings-color: $blue-abyss;
+
+// Core theme & link colors
+$primary: $blue-deep;
+$link-color: $blue-deep;
+$link-hover-color: $blue-abyss;
+
+// Navigation & Table of Contents
+$navbar-bg: $blue-abyss;
+$navbar-fg: #ffffff;
+$navbar-hl: $blue-highlight;
+$toc-active-border: $blue-deep;
+$toc-color: #334e68;
+
+// Inline code & code blocks
+$code-bg: $blue-soft;
+$code-color: $blue-abyss;
+$code-block-bg: #f6f9fc;
+$code-block-border-left: $blue-deep;
+
+/*-- scss:rules --*/
+h1,
+h2,
+h3,
+.navbar-title {
+    letter-spacing: -0.02em;
+}
+
+.navbar-title {
+    font-family: $headings-font-family;
+    font-weight: 700;
+}
+
+h2 {
+    border-bottom: 1px solid $blue-border;
+    padding-bottom: 0.25rem;
+}
+
+.callout {
+    border-left-color: $blue-deep;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+.quarto-post .thumbnail:empty {
+    display: none;
+}
+
+.quarto-post .body {
+    padding-left: 0;
+}
+
+// Keep listing blocks aligned flush with main text column
+#blog,
+.quarto-listing {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    max-width: 100%;
+}
+
+#projects,
+.quarto-listing {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    max-width: 100%;
+}
